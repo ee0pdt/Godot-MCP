@@ -62,7 +62,6 @@ export class GodotConnection {
         
         // Use protocol option to match Godot's supported_protocols
         this.ws = new WebSocket(this.url, {
-          protocol: 'json',
           handshakeTimeout: 8000,  // Increase handshake timeout
           perMessageDeflate: false // Disable compression for compatibility
         });
